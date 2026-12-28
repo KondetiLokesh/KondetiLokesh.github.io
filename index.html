@@ -139,7 +139,7 @@ a.card-link:active{background:var(--indigo-dark);color:#fff}
 .contact{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:34px}
 .contact .open{font-size:1.05rem;font-weight:600;color:#2c3260;margin-bottom:22px}
 .contact-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:14px}
-.contact-row .value{font-weight:700;word-break:break-all}
+.contact-row .value{font-weight:700;word-break:normal;overflow-wrap:anywhere;font-size:.98rem;line-height:1.45}
 .copy-btn{background:#fff;border:1px solid var(--line);border-radius:11px;min-height:44px;padding:10px 18px;
   font-family:inherit;font-weight:800;font-size:.92rem;cursor:pointer}
 .copy-btn:hover{border-color:var(--indigo);color:var(--indigo)}
@@ -452,18 +452,18 @@ footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);color:v
   <div class="contact">
     <p class="open">Open to QA Test Engineer roles across India. Immediate joiner — available to join now.</p>
     <div class="contact-row">
-      <span class="value">📧 Email: lokeshkondeti156@gmail.com</span>
+      <span class="value">📧 Email:<br>lokeshkondeti156@gmail.com</span>
       <button class="copy-btn" id="copyBtn" type="button">Copy email</button>
     </div>
     <div class="contact-row">
-      <span class="value">📱 Phone / WhatsApp: +91 82477 71604</span>
+      <span class="value">📱 Phone / WhatsApp:<br>+91 82477 71604</span>
       <button class="copy-btn" id="copyPhoneBtn" type="button">Copy number</button>
     </div>
     <div class="contact-row">
-      <span class="value">💼 LinkedIn: Lokesh Kondeti</span>
+      <span class="value">💼 LinkedIn:<br>Lokesh Kondeti</span>
       <button class="copy-btn" id="copyLinkedinBtn" type="button">Copy profile</button>
     </div>
-    <div class="contact-row"><span class="value">📍 Location: Hyderabad, willing to relocate</span></div>
+    <div class="contact-row"><span class="value">📍 Location:<br>Hyderabad, willing to relocate</span></div>
     <div class="cta">
       <a class="btn btn-green" href="https://wa.me/918247771604" target="_blank" rel="noopener" data-open-label="Opening WhatsApp" data-copy-value="+91 82477 71604">WhatsApp</a>
       <a class="btn btn-white" href="tel:+918247771604" data-open-label="Calling Lokesh" data-copy-value="+91 82477 71604">Call</a>
